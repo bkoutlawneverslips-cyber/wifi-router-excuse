@@ -1,7 +1,7 @@
 """One-line entry: writes the line to /output/entry.txt (./output/entry.txt locally)."""
 import os
 
-LINE = "I dropped your call to save you: the microwave was listening, the baby monitor was judging, and honestly, you needed a dramatic pause."
+LINE = "I dropped your call to save you: the microwave was eavesdropping, the baby monitor was judging, and you needed a dramatic pause."
 
 
 def main() -> None:
