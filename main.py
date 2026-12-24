@@ -1,4 +1,7 @@
-"""One-line entry: writes the line to /output/entry.txt (./output/entry.txt locally)."""
+"""Wi-Fi router excuse entry: writes one line (<=160 chars) to /output/entry.txt.
+
+Locally, when /output does not exist, writes ./output/entry.txt instead.
+"""
 import os
 
 LINE = "I dropped your call to save you: the microwave was eavesdropping, the baby monitor was judging, and you needed a dramatic pause."
